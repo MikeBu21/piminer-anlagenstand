@@ -38,6 +38,18 @@
       ]
     },
     {
+      "id": "6c06533093b535b89140d5d381aea60d",
+      "name": "piminer",
+      "serial": "95eee68bef46f19e",
+      "backups": [
+        {
+          "file": "auto6c06533093b535b89140d5d381aea60d.bin",
+          "at": "2026-12-10T17:53:17",
+          "code": "pim1.auto6c06533093b535b89140d5d381aea60d.z1emXYUCEKc8HX8OPaz18O1EZj0_5VhztoL7xiCTcco"
+        }
+      ]
+    },
+    {
       "id": "_unbekannt",
       "name": "Unbekannt",
       "backups": [
