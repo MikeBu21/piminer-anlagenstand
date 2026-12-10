@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "devices": [
+    {
+      "id": "cb1f5f56eed878432116ec5c798bd1ce",
+      "name": "Osswald Lindel (piminer)",
+      "serial": "26362dc6ff8c54ee",
+      "backups": [
+        {
+          "file": "X_PgHOb9T7e0pX6PGk7toyrj.bin",
+          "at": "2026-12-10T17:21:04",
+          "code": "pim1.X_PgHOb9T7e0pX6PGk7toyrj.tH06GkAR_1167LCxb76Il6xDoP1nNTvFPaf-79l77ew"
+        }
+      ]
+    },
+    {
+      "id": "_unbekannt",
+      "name": "Unbekannt",
+      "backups": [
+        {
+          "file": "auto6e5f0b62fdde19c2a935eb1dea98810c.bin",
+          "at": ""
+        }
+      ]
+    }
+  ]
+}
