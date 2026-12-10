@@ -2,6 +2,18 @@
   "v": 1,
   "devices": [
     {
+      "id": "d0f4b65857b9a4e42b941476183bbe91",
+      "name": "OPA Pichlern (piminer)",
+      "serial": "863b16d485a462fa",
+      "backups": [
+        {
+          "file": "mP0leAH-0IFn_QmrrPr32-5Y.bin",
+          "at": "2026-12-10T17:21:44",
+          "code": "pim1.mP0leAH-0IFn_QmrrPr32-5Y.e7j6SJm-Vwppj8G2CNV-B4d9UB6LODbg7OMSt7Eij1k"
+        }
+      ]
+    },
+    {
       "id": "cb1f5f56eed878432116ec5c798bd1ce",
       "name": "Osswald Lindel (piminer)",
       "serial": "26362dc6ff8c54ee",
