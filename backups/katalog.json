@@ -2,6 +2,18 @@
   "v": 1,
   "devices": [
     {
+      "id": "208172d6b99035cd2873d446d257a0e5",
+      "name": "Lukas Kraut (piminer)",
+      "serial": "6ea302c59a8f37c8",
+      "backups": [
+        {
+          "file": "fIEyrQj62btmUdOGOFfQeUfB.bin",
+          "at": "2026-12-10T17:21:54",
+          "code": "pim1.fIEyrQj62btmUdOGOFfQeUfB.aG5Ic_etWMnTBg-E3bJn-2KQCOoQ_mt4vV4DOZMbTH4"
+        }
+      ]
+    },
+    {
       "id": "d0f4b65857b9a4e42b941476183bbe91",
       "name": "OPA Pichlern (piminer)",
       "serial": "863b16d485a462fa",
